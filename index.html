@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Events Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>JavaScript Events – Complete Demo</h1>
+
+  <!-- 1. UI EVENTS -->
+  <section>
+    <h2>1. UI Events</h2>
+    <button id="btnWelcome">Click Me</button>
+    <p id="welcomeMsg"></p>
+
+    <div ondblclick="showDoubleClick()" class="box">
+      Double Click Me
+    </div>
+    <p id="dblMsg"></p>
+
+    <div id="hoverBox" class="box">
+      Hover Over Me
+    </div>
+    <p id="hoverResult"></p>
+  </section>
+
+  <!-- 2. KEYBOARD EVENTS -->
+  <section>
+    <h2>2. Keyboard Events</h2>
+    <input type="text" id="studentName" placeholder="Type your name">
+    <p>Key Pressed: <span id="keyPressed"></span></p>
+  </section>
+
+  <!-- 3. FOCUS & BLUR -->
+  <section>
+    <h2>3. Focus & Blur Events</h2>
+    <input type="email" id="emailField" placeholder="Enter email">
+    <p id="focusMsg"></p>
+  </section>
+
+  <!-- 4. FORM EVENTS -->
+  <section>
+    <h2>4. Form Events</h2>
+    <form id="registrationForm">
+      <input type="text" id="formName" placeholder="Your Name" required>
+
+      <select id="department">
+        <option value="">Select Department</option>
+        <option value="IT">IT</option>
+        <option value="Business">Business</option>
+        <option value="Engineering">Engineering</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formOutput"></p>
+  </section>
+
+  <!-- 5. DOCUMENT & WINDOW EVENTS -->
+  <section>
+    <h2>5. Document & Window Events</h2>
+    <p id="docMsg"></p>
+    <p id="resizeMsg"></p>
+  </section>
+
+  <!-- 6. MEDIA EVENTS -->
+  <section>
+    <h2>6. Media Events</h2>
+    <video id="videoDemo" width="320" controls>
+      <source src="sample.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <p id="videoStatus"></p>
+  </section>
+
+  <!-- 7. CLIPBOARD EVENTS -->
+  <section>
+    <h2>7. Clipboard Events</h2>
+    <input type="text" id="copyField" value="Copy or Cut this text">
+    <p id="clipboardMsg"></p>
+  </section>
+
+  <!-- 8. DRAG & DROP -->
+  <section>
+    <h2>8. Drag & Drop</h2>
+    <div id="dragItem" draggable="true" class="drag">
+      Drag Me
+    </div>
+    <div id="dropZone" class="drop">
+      Drop Here
+    </div>
+    <p id="dragMsg"></p>
+  </section>
+
+  <!-- 9. EVENT DELEGATION -->
+  <section>
+    <h2>9. Event Delegation</h2>
+    <ul id="studentList">
+      <li>Ali <button class="delete">Delete</button></li>
+      <li>Hassan <button class="delete">Delete</button></li>
+      <li>Fatima <button class="delete">Delete</button></li>
+    </ul>
+  </section>
+
+  <script src="scribt.js"></script>
+</body>
+</html>
